@@ -43,7 +43,7 @@
 | `company_id` | integer   | foreign key, not null |
 * `company_id` references `companies` table
 
-## `company_todos`
+## `todo_list_collection`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | primary key, not null |
@@ -51,13 +51,24 @@
 * `company_id` references `companies` table
 
 ## `todos_list`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | primary key, not null |
-| `name`       | string    | not null              |
-| `details`    | text      |                       |
-| `company_id` | integer   | foreign key, not null |
-* `company_id` references `companies` table
+| column name          | data type | details               |
+|----------------------|-----------|-----------------------|
+| `id`                 | integer   | primary key, not null |
+| `name`               | string    | not null              |
+| `details`            | text      |                       |
+| `todo_collection_id` | integer   | foreign key, not null |
+* `FIX THIS` references `companies` table
+
+## `todo_task`
+| column name    | data type | details                 |
+|----------------|-----------|-------------------------|
+| `id`           | integer   | primary key, not null   |
+| `name`         | string    | not null                |
+| `done`         | boolean   | not null, default false |
+| `todo_list_id` | integer   | foreign key, not null   |
+| `due_date`     | datetime  | not null                |
+| `details`      | text      |                         |
+* `todo_list_id` references `todo_list_table`
 
 ## `messages`
 | column name  | data type | details                      |
