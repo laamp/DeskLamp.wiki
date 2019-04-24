@@ -12,6 +12,22 @@
 | `owner`          | bool      | not null, default false |
 | `timestamps`     | datetime  | not null                |
 
+## `companies`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | primary key, not null |
+| `name`        | string    | not null, unique      |
+| `description` | text      |                       |
+
+## `boards`
+| column name   | data type | details                                    |
+|---------------|-----------|--------------------------------------------|
+| `id`          | integer   | primary key, not null                      |
+| `name`        | string    | not null                                   |
+| `description` | text      |                                            |
+| `company id`  | integer   | not null                                   |
+| `type`        | string    | not null, "company" || "team" || "project" |
+
 ## `messages`
 | column name  | data type | details                      |
 |--------------|-----------|------------------------------|
