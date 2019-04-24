@@ -12,14 +12,21 @@
 | `owner`          | bool      | not null, default false |
 | `timestamps`     | datetime  | not null                |
 
-## `companies`
+## `users_to_orgs`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | primary key, not null |
+| `user_id`    | integer   | foreign key, not null |
+| `org_id`     | integer   | foreign key, not null
+
+## `organizations`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | primary key, not null |
 | `name`        | string    | not null, unique      |
 | `description` | text      |                       |
 
-## `boards`
+## `hubs`
 | column name   | data type | details                                    |
 |---------------|-----------|--------------------------------------------|
 | `id`          | integer   | primary key, not null                      |
@@ -29,7 +36,7 @@
 | `type`        | string    | not null, "company" || "team" || "project" |
 * `company_id` references `companies` table
 
-## `chat`
+## `chats`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | primary key, not null |
