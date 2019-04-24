@@ -1,1 +1,0 @@
-# DeskLamp Design Documents
