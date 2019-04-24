@@ -48,6 +48,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | primary key, not null |
 | `company_id` | integer   | foreign key, not null |
+* `company_id` references `companies` table
 
 ## `messages`
 | column name  | data type | details                      |
