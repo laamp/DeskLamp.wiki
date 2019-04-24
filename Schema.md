@@ -25,8 +25,29 @@
 | `id`          | integer   | primary key, not null                      |
 | `name`        | string    | not null                                   |
 | `description` | text      |                                            |
-| `company id`  | integer   | not null                                   |
+| `company id`  | integer   | foreign key, not null                      |
 | `type`        | string    | not null, "company" || "team" || "project" |
+* `company_id` references `companies` table
+
+## `chat`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | primary key, not null |
+| `company_id` | integer   | foreign key, not null |
+* `company_id` references `companies` table
+
+## `message_board`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | primary key, not null |
+| `company_id` | integer   | foreign key, not null |
+* `company_id` references `companies` table
+
+## `company_todos`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | primary key, not null |
+| `company_id` | integer   | foreign key, not null |
 
 ## `messages`
 | column name  | data type | details                      |
