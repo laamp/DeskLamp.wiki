@@ -50,6 +50,15 @@
 | `company_id` | integer   | foreign key, not null |
 * `company_id` references `companies` table
 
+## `todos_list`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | primary key, not null |
+| `name`       | string    | not null              |
+| `details`    | text      |                       |
+| `company_id` | integer   | foreign key, not null |
+* `company_id` references `companies` table
+
 ## `messages`
 | column name  | data type | details                      |
 |--------------|-----------|------------------------------|
