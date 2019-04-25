@@ -81,8 +81,49 @@
         created_at: "Nov 3, 2017"
       },
     },
+    todo_list_collections: {
+      1: {
+        id: 1,
+        hub_id: 300
+      }
+    },
+    todo_lists: {
+      2: {
+        id: 2,
+        name: "Priority Tasks",
+        details: "P0 tasks",
+        todo_collection_id: 1
+      }
+    },
+    todo_list_tasks: {
+      1: {
+        id: 1,
+        name: "Login screen",
+        done: false,
+        details: "Fix login screen issue",
+        todo_list_id: 2,
+        due_date: "Dec 20, 2019"
+      }
+    },
     ui: {
       loading: true / false
+    },
+    schedules: {
+      1: {
+        id: 1,
+        hub_id: 110
+      }
+    },
+    events: {
+      1: {
+        id: 1,
+        author_id: 1,
+        timestamp: "some date",
+        note: "Christmas Eve",
+        timeframe: "All day",
+        schedule_id: 1,
+        users_events_id: 2
+      }
     },
     errors: {
       login: [
