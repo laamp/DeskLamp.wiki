@@ -33,7 +33,7 @@
 | `name`        | string    | not null                                   |
 | `description` | text      |                                            |
 | `org_id`      | integer   | foreign key, not null                      |
-| `type`        | string    | not null, "company" || "team" || "project" |
+| `type`        | string    | not null, "company" or "team" or "project" |
 * `org_id` references `organizations` table
 
 ## `chats`
