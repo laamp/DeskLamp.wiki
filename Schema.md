@@ -36,13 +36,6 @@
 | `type`        | string    | not null, "company" or "team" or "project" |
 * `org_id` references `organizations` table
 
-## `chats`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | primary key, not null |
-| `hub_id`     | integer   | foreign key, not null |
-* `hub_id` references `hubs` table
-
 ## `messages`
 | column name  | data type | details                      |
 |--------------|-----------|------------------------------|
@@ -71,17 +64,6 @@
 | `message_board_id` | text      | not null              |
 * `message_board_id` references `message_boards` table
 
-## `mb_post_comments`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | primary key, not null |
-| `author_id`  | integer   | foreign key, not null |
-| `timestamp`  | datetime  | not null              |
-| `body`       | text      | not null              |
-| `mb_post_id` | integer   | foreign key, not null |
-* `mb_post_id` references `message_board_posts` table
-* `author_id` references `users` table
-
 ## `todo_list_collections`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
@@ -109,17 +91,6 @@
 | `details`      | text      |                         |
 * `todo_list_id` references `todo_lists` table
 
-## `todo_task_comments`
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| `id`           | integer   | primary key, not null |
-| `author_id`    | integer   | foreign key, not null |
-| `timestamp`    | datetime  | not null              |
-| `body`         | text      | not null              |
-| `todo_task_id` | integer   | foreign key, not null |
-* `todo_task_id` references `todo_tasks` table
-* `author_id` references `users` table
-
 ## `schedules`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -136,34 +107,5 @@
 | `notes`           | text      | not null              |
 | `timeframe`       | string    |                       |
 | `schedule_id`     | integer   | foreign key, not null |
-| `users_events_id` | integer   | foreign key           |
 * `author_id` references `users` table
 * `schedule_id` references `schedules` table
-* `users_events_id` references `users_events` table
-
-## `users_events`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`        | integer   | primary key, not null |
-| `user_id`   | integer   | foreign key, not null |
-| `event_id`  | integer   | foreign key, not null |
-* `user_id` references `users` table
-* `event_id` references `events` table
-
-## `docs_and_files`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`        | integer   | primary key, not null |
-| `hub_id`    | integer   | foreign key, not null |
-* `hub_id` references `hubs` table
-
-## `docs`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`        | integer   | primary key, not null |
-| `author_id` | integer   | foreign key, not null |
-| `title`     | string    | not null              |
-| `body`      | text      | not null              |
-| `timestamp` | datetime  | not null              |
-| `file`      | data      |                       |
-* `author_id` references `users` table
