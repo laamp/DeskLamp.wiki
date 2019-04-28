@@ -18,6 +18,29 @@
 * `PATCH /api/hubs/:id` -- updates a hub
 * `DELETE /api/hubs/:id` -- removes a hub
 ### `message_board_posts`
+* `GET /api/mb_posts` -- index view for message board
+* `GET /api/mb_posts/:mb_post_id` -- show a specific message board post
+* `POST /api/mb_posts` -- create new post on the message board
+* `PATCH /api/mb_posts/:mb_post_id` -- update post on the message board
+* `DELETE /api/mb_posts/:mb_post_id` -- remove post from the message board
 ### `todo_lists`
+* `GET /api/todo_lists` -- index view for todo lists
+* `GET /api/todo_lists/:todo_list_id` -- show view for a specific todo list
+* `POST /api/todo_lists` -- create new todo list
+* `PATCH /api/todo_lists/:todo_list_id` -- update a todo list
+* `DELETE /api/todo_lists/:todo_list_id` -- delete a todo list
 ### `todo_tasks`
+* `GET /api/todo_tasks` -- index view for all tasks within a todo list
+* `GET /api/todo_tasks/:task_id` -- show view for a specific task with a todo list
+* `POST /api/todo_tasks` -- create new task inside a todo list
+* `PATCH /api/todo_tasks/:task_id` -- update task on a todo list
+* `DELETE /api/todo_tasks/:task_id` -- delete task from a todo list
 ### `events`
+* `GET /api/events` -- index view for all events within a schedule
+* `GET /api/events/:event_id` -- show view for a specific event within the schedule
+* `POST /api/events` -- create new event inside the schedule
+* `PATCH /api/events/:event_id` -- update event on the schedule
+* `DELETE /api/events/:event_id` -- delete an event from the schedule
+
+
+
