@@ -55,32 +55,6 @@
         created_at: "Jun 13, 2018"
       }
     },
-    chats: {
-      230: {
-        id: 230,
-        hub_id: 21,
-      },
-      728: {
-        id: 728,
-        hub_id: 9,
-      }
-    },
-    messages: {
-      10002: {
-        id: 10002,
-        user_id: 443,
-        chat_id: 32,
-        body: "Hello. Good morning! :wave:",
-        created_at: "Oct 2, 2019"
-      },
-      568: {
-        id: 568,
-        user_id: 89,
-        chat_id: 2073,
-        body: ":party-parrot:",
-        created_at: "Nov 3, 2017"
-      },
-    },
     todo_list_collections: {
       1: {
         id: 1,
@@ -105,9 +79,6 @@
         due_date: "Dec 20, 2019"
       }
     },
-    ui: {
-      loading: true / false
-    },
     schedules: {
       1: {
         id: 1,
@@ -124,6 +95,9 @@
         schedule_id: 1,
         users_events_id: 2
       }
+    },
+    ui: {
+      loading: true / false
     },
     errors: {
       login: [
