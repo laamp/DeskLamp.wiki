@@ -1,23 +1,25 @@
 ## `users`
-| column name      | data type | details                 |
-|------------------|-----------|-------------------------|
-| `id`             | integer   | primary key, not null   |
-| `email`          | string    | not null, unique        |
-| `name`           | string    | not null                |
-| `company_name`   | string    |                         |
-| `job_title`      | string    |                         |
-| `password_digest`| string    | not null, unique        |
-| `session_token`  | string    | not null, unique        |
-| `avatar_url`     | string    |                         |
-| `owner`          | bool      | not null, default false |
-| `timestamps`     | datetime  | not null                |
+| column name      | data type | details                   |
+|------------------|-----------|---------------------------|
+| `id`             | integer   | not null, primary key     |
+| `email`          | string    | not null, unique, indexed |
+| `name`           | string    | not null                  |
+| `company_name`   | string    |                           |
+| `job_title`      | string    |                           |
+| `password_digest`| string    | not null, unique          |
+| `session_token`  | string    | not null, unique, indexed |
+| `avatar_url`     | string    |                           |
+| `owner`          | bool      | not null, default false   |
+| `timestamps`     | datetime  | not null                  |
+* `users` will belong to `organizations` through `users_to_orgs` table
+* `users` have many `message_board_posts` from `author_id`
 
 ## `users_to_orgs`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | primary key, not null |
 | `user_id`    | integer   | foreign key, not null |
-| `org_id`     | integer   | foreign key, not null
+| `org_id`     | integer   | foreign key, not null |
 
 ## `organizations`
 | column name   | data type | details               |
@@ -36,17 +38,6 @@
 | `type`        | string    | not null, "company" or "team" or "project" |
 * `org_id` references `organizations` table
 
-## `messages`
-| column name  | data type | details                      |
-|--------------|-----------|------------------------------|
-| `id`         | integer   | primary key, not null        |
-| `user_id`    | integer   | foreign key, not null, index |
-| `chat_id`    | integer   | foreign key, not null, index |
-| `body`       | text      | not null                     |
-| `timestamps` | datetime  | not null                     |
-* `user_id` references `users` table
-* `chat_id` references `chats` table
-
 ## `message_boards`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
@@ -61,6 +52,7 @@
 | `category`         | string    |                       |
 | `title`            | string    | not null              |
 | `body`             | text      | not null              |
+author_id
 | `message_board_id` | text      | not null              |
 * `message_board_id` references `message_boards` table
 
