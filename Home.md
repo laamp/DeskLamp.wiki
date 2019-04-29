@@ -1,3 +1,5 @@
+Welcome to the DeskLamp Wiki Pages!
+
 # DeskLamp Design Documents
 
 [DeskLamp Live](https://github.com/laamp/DeskLamp/wiki)
