@@ -11,7 +11,7 @@
 ### `organizations`
 * `POST /api/organizations` -- create new org for current user
 ### `users_to_organizations`
-* `PATCH /api/users_to_organizations/:user_id` -- adds a user to the current org
+* `POST /api/users_to_organizations` -- adds a user to the current org
 ### `hubs`
 * `GET /api/hubs` -- get all relevant hubs for the current user
 * `GET /api/hubs/:id` -- takes current user to a specific hub's home page
@@ -33,7 +33,7 @@
 ### `todo_tasks`
 * `GET /api/todo_tasks` -- index view for all tasks within a todo list
 * `GET /api/todo_tasks/:task_id` -- show view for a specific task with a todo list
-* `POST /api/todo_tasks` -- create new task inside a todo list
+* `POST /api/todo_lists/:todo_list_id/todo_tasks` -- create new task inside a todo list
 * `PATCH /api/todo_tasks/:task_id` -- update task on a todo list
 * `DELETE /api/todo_tasks/:task_id` -- delete task from a todo list
 ### `events`
