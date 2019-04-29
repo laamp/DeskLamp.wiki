@@ -1,33 +1,33 @@
 # Frontend Routes
 
 ### App Components
-* `Root`
-  * `App`
-    * `Navbar`
-    * `DeskLamp` (main app component)
+* Root
+  * App
+    * Navbar
+    * DeskLamp (main app component)
 
 ### Routes
 * `/`
-  * `SplashScreen`
+  * SplashScreen
 * `/login`
-  * `NewSessionForm`
+  * NewSessionForm
 * `/signup`
-  * `NewSessionForm`
+  * NewSessionForm
 * `/org/:org_id`
-  * `HubIndex`
-    * `HubItem`
+  * HubIndex
+    * HubItem
 * `/hub/:hub_id`
-  * `MessageBoard`
-  * `TodoCollection`
-  * `Schedule`
+  * MessageBoard
+  * TodoCollection
+  * Schedule
 * `/message_board/:mb_id`
-  * `MessageBoardIndex`
-    * `MessageBoardPost`
+  * MessageBoardIndex
+    * MessageBoardPost
 * `/todo_lists/:todo_list_id`
-  * `TodoListIndex`
-    * `TodoList`
-      * `TodoTask`
+  * TodoListIndex
+    * TodoList
+      * TodoTask
 * `/schedule/:schedule_id`
-  * `Calendar`
-  * `EventIndex`
-    * `Event`
+  * Calendar
+  * EventIndex
+    * Event
