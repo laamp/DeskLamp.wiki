@@ -9,8 +9,9 @@
 * `POST /api/session` -- create new session (log in)
 * `DELETE /api/session` -- destroy current session (log out)
 ### `organizations`
-* `POST /api/orgs` -- create new org for current user
-* `PATCH /api/orgs/:user_id` -- adds a user to the current org
+* `POST /api/organizations` -- create new org for current user
+### `users_to_organizations`
+* `PATCH /api/users_to_organizations/:user_id` -- adds a user to the current org
 ### `hubs`
 * `GET /api/hubs` -- get all relevant hubs for the current user
 * `GET /api/hubs/:id` -- takes current user to a specific hub's home page
@@ -18,11 +19,11 @@
 * `PATCH /api/hubs/:id` -- updates a hub
 * `DELETE /api/hubs/:id` -- removes a hub
 ### `message_board_posts`
-* `GET /api/mb_posts` -- index view for message board
-* `GET /api/mb_posts/:mb_post_id` -- show a specific message board post
-* `POST /api/mb_posts` -- create new post on the message board
-* `PATCH /api/mb_posts/:mb_post_id` -- update post on the message board
-* `DELETE /api/mb_posts/:mb_post_id` -- remove post from the message board
+* `GET /api/message_board_posts` -- index view for message board
+* `GET /api/message_board_posts/:message_board_post_id` -- show a specific message board post
+* `POST /api/message_board_posts` -- create new post on the message board
+* `PATCH /api/message_board_posts/:message_board_post_id` -- update post on the message board
+* `DELETE /api/message_board_posts/:message_board_post_id` -- remove post from the message board
 ### `todo_lists`
 * `GET /api/todo_lists` -- index view for todo lists
 * `GET /api/todo_lists/:todo_list_id` -- show view for a specific todo list
