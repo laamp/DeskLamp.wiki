@@ -32,6 +32,8 @@
 | `user_id`    | integer   | foreign key, not null, indexed |
 | `org_id`     | integer   | foreign key, not null, indexed |
 * joins table for `users` and `organizations`
+* `user_id` references `users` table
+* `org_id` references `organizations` table
 
 ## `hubs`
 | column name   | data type | details                                    |
@@ -65,6 +67,7 @@
 | `body`             | text      | not null                       |
 | `author_id`        | integer   | foreign key, not null, indexed |
 | `message_board_id` | integer   | foreign key, not null, indexed |
+* `author_id` references `users` table
 * `message_board_id` references `message_boards` table
 * `message_board_posts` belong to `message_boards`
 * `message_board_posts` belong to `users`
