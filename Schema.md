@@ -20,8 +20,7 @@
 | `description` | text      |                           |
 | `timestamps`  | datetime  | not null                  |
 
-## `users_to_organizations` 
-### Join table
+## `users_to_organizations` (join table)
 | column name           | data type | details                        |
 |-----------------------|-----------|--------------------------------|
 | `id`                  | integer   | primary key, not null          |
