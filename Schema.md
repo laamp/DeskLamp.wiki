@@ -9,7 +9,6 @@
 | `password_digest`| string    | not null                  |
 | `session_token`  | string    | not null, unique, indexed |
 | `avatar_url`     | string    |                           |
-| `owner`          | bool      | not null, default false   |
 | `timestamps`     | datetime  | not null                  |
 
 ## `organizations`
@@ -21,11 +20,12 @@
 | `timestamps`  | datetime  | not null                  |
 
 ## `users_to_organizations` (join table)
-| column name           | data type | details                        |
-|-----------------------|-----------|--------------------------------|
-| `id`                  | integer   | primary key, not null          |
-| `user_id`             | integer   | foreign key, not null, indexed |
-| `organization_id`     | integer   | foreign key, not null, indexed |
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | primary key, not null          |
+| `user_id`         | integer   | foreign key, not null, indexed |
+| `organization_id` | integer   | foreign key, not null, indexed |
+| `admin`           | bool      | not null, default false        |
 * `user_id` references `users` table
 * `organization_id` references `organizations` table
 
