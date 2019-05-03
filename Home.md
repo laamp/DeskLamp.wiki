@@ -2,7 +2,7 @@ Welcome to the DeskLamp Wiki Pages!
 
 # DeskLamp Design Documents
 
-[DeskLamp Live](https://github.com/laamp/DeskLamp/wiki)
+[DeskLamp Live](https://desklamp.herokuapp.com/)
 * [MVP List](https://github.com/laamp/DeskLamp/wiki/mvp-list)
 * [Schema](https://github.com/laamp/DeskLamp/wiki/schema)
 * [Sample State](https://github.com/laamp/DeskLamp/wiki/sample-state)
