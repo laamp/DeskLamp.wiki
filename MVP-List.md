@@ -3,7 +3,7 @@ DeskLamp, a BaseCamp clone, is a web application that allows users to collaborat
 
 ## 1. Hosting on Heroku (04.30.2019, 0.5 day(s))
 
-## 2. New account creation, loging, and guest/demo login (05.01.2019, 2.0 day(s))
+## 2. New account creation, logging, and guest/demo login (05.01.2019, 2.0 day(s))
 * Users can sign up, sign in, and log out
 * Users can use a demo account to gain access to the site's functionality
 * Users are prohibited from using certain features unless they log in
